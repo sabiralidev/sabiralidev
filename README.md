@@ -36,7 +36,6 @@
 
 </div>
 
-
 ⚡ Engineering Profile
 
 ```bash
