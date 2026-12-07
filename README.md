@@ -9,11 +9,11 @@
 <br />
 <!-- QUICK CONNECT PILLS -->
 <p align="center">
-  <a href="https://linkedin.com/in/sabir-ali-837501340">
+  <a href="https://linkedin.com/in/sabiralidev">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="https://sabir-dev.vercel.app">
+  <a href="https://sabiralidev.com">
     <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Portfolio" />
   </a>
   &nbsp;
