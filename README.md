@@ -1,7 +1,6 @@
 <div align="center">
 <!-- ==================== ANIMATED HEADER ==================== -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,50:16213e,100:0f3460&height=200&section=header&text=SABIR%20ALI&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Engineer%20%7C%20Product%20Engineer&descSize=16&descAlignY=55" alt="Sabir Ali - Header" />
-
 <!-- TYPING ANIMATION -->
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Building+scalable%2C+high-performance+web+apps;Modern+Frontend+%7C+APIs+%7C+Cloud+Databases;Turning+complex+logic+into+clean+code;Continuous+Learner+%26+Product+Mindset" alt="Typing Animation" />
