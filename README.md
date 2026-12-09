@@ -149,7 +149,6 @@ const sabirAli = {
 │  • Resilient Auth (JWT / OAuth2)      • Real-World SaaS Execution      │
 └────────────────────────────────────────────────────────────────────────┘
 ```
-
 ---
 
 <!-- ==================== ANIMATED FOOTER ==================== -->
